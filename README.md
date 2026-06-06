@@ -1,2 +1,18 @@
-# ArNitaInfotech_MachineLearning_MovieGenreClassification
-ML model that predicts movie genre from plot summaries | TF-IDF + Logistic Regression | 54,000+ IMDB movies | 58.58% accuracy
+# Movie Genre Classification
+Predicts movie genre from plot summary using Machine Learning.
+
+## Dataset
+IMDB Genre Classification — 54,000+ movies (Kaggle)
+
+## Models Used
+- Logistic Regression — 58.58% accuracy ✅ Best
+- Linear SVM
+- Naive Bayes
+
+## Tools
+Python, scikit-learn, TF-IDF, pandas, matplotlib
+
+## Results
+- Test Accuracy: 58.58%
+- Weighted F1 Score: 0.59
+- Best genre: Western (86% F1)
