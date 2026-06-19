@@ -2,10 +2,10 @@
 Predicts movie genre from plot summary using Machine Learning.
 
 ## Dataset
-IMDB Genre Classification — 54,000+ movies (Kaggle)
+IMDB Genre Classification: 54,000+ movies (Kaggle)
 
 ## Models Used
-- Logistic Regression — 58.58% accuracy ✅ Best
+- Logistic Regression: 58.58% accuracy ✅ Best
 - Linear SVM
 - Naive Bayes
 
